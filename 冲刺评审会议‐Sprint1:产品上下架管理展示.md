@@ -1,4 +1,4 @@
-# Sprint 评审会议纪要 - 产品上下架管理功能
+# Sprint1 评审会议纪要 - 产品上下架管理功能
 
 **会议类型**：Sprint1 评审会议 (Sprint Review Meeting)  
 **日期**：2023年11月8日  
